@@ -6,12 +6,26 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "vercel:pull": "npx vercel pull --yes --environment=development",
+    "vercel:build": "npx vercel build",
+    "vercel:deploy": "npx vercel deploy --prebuilt",
+    "vercel:deploy:prod": "npx vercel deploy --prebuilt --prod"
   },
   "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.42",
+    "@ai-sdk/google": "^3.0.26",
+    "@ai-sdk/react": "^3.0.84",
+    "@supabase/ssr": "^0.8.0",
+    "@supabase/supabase-js": "^2.95.3",
+    "ai": "^6.0.82",
+    "lucide-react": "^0.563.0",
     "next": "16.1.6",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "zod": "^4.3.6"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
